@@ -40,6 +40,7 @@ def test_Add_new_data() :
     print(response.text)
     
     FINAL_DET_API = BASE_URL+"api/FinalStudentDetails/"+str(saved_id)
+    print("\nFINAL DETAILS API")
     print(FINAL_DET_API)
     response = requests.get(FINAL_DET_API)
     print("\nALL STUDENT INFO")
